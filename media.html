@@ -9,7 +9,21 @@
   main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:18px;margin:28px 0}
   article{padding:26px;background:#fffef9;border:1px solid #d5d9cb;border-radius:10px;scroll-margin-top:20px}
   article:target{outline:2px solid #825126}small{color:#825126;letter-spacing:1px;text-transform:uppercase;font-weight:bold}
-  </style><nav><a href="./">← Venture Atlas</a><a href="daily.html">Daily edition</a><a href="feed.xml">RSS</a></nav>
+  </style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Meetei+Mayek&amp;family=Noto+Sans+Ol+Chiki&amp;display=swap"><style>
+  .language{width:min(1160px,92%);margin:12px auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:10px;font:14px system-ui}
+  .language label{white-space:nowrap}
+  #translation{color:#445950;font-size:12px}
+  #language{font:16px/1.5 system-ui;padding:8px;border-radius:7px;border:1px solid #b5bfb3;background:#fffef9;color:#143d32;max-width:55%}
+  :is(html:lang(mni),html:lang(sat)) body :is(h1,h2,h3,small,input,button,select,nav,footer),body:lang(mni),body:lang(sat),#language:lang(mni),#language:lang(sat),#language option{font-family:system-ui,"Noto Sans Meetei Mayek","Noto Sans Ol Chiki",sans-serif}
+  html:not(:lang(en)) :is(h1,h2,h3,b){letter-spacing:normal;line-height:1.35;overflow-wrap:anywhere}
+  html:not(:lang(en)) h1{font-size:clamp(32px,4.5vw,60px)}
+  html:not(:lang(en)) .hero h1{max-width:54%}
+  html:not(:lang(en)) :is(header,nav){flex-wrap:wrap}
+  html:not(:lang(en)) .hero a{display:inline-block;margin-block:5px}
+  html[dir=rtl] .hero svg{right:auto;left:0;transform:scaleX(-1)}
+  @media(max-width:760px){html:not(:lang(en)) .hero h1{max-width:100%}}
+  </style><script defer src="language.js"></script><div class="language"><span id="translation" role="status"></span>
+  <label for="language">🌐 <span lang="en">Language</span></label><select id="language"><option value="en">English</option></select></div><nav><a href="./">← Venture Atlas</a><a href="daily.html">Daily edition</a><a href="feed.xml">RSS</a></nav>
   <h1>Media ideas</h1><p>2026-12-19 · One new idea and ten rotating field notes</p>
   <nav><a href="food.html">Food</a><a href="nature.html">Nature</a><a href="creative.html">Creative</a><a href="travel.html">Travel</a><a href="trades.html">Trades</a><a href="retail.html">Retail</a><a href="learning.html">Learning</a><a href="care.html">Care</a><a href="sport.html">Sport</a><a href="media.html">Media</a></nav>
   <main>
