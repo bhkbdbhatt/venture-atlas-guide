@@ -25,6 +25,12 @@
 }
 
   const picker = document.getElementById('language')
+  window.addEventListener('load', () => {
+    const fonts = document.createElement('link')
+    fonts.rel = 'stylesheet'
+    fonts.href = 'https://fonts.googleapis.com/css2?family=Noto+Sans+Meetei+Mayek&family=Noto+Sans+Ol+Chiki&display=swap'
+    document.head.append(fonts)
+  })
   const names = new Intl.DisplayNames(['en'], {type:'language'})
   for (const [code, [label]] of Object.entries(languages)) {
     const english = names.of(code)
